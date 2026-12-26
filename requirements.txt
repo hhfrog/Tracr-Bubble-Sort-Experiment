@@ -1,0 +1,10 @@
+# Tracr itself is not on this list. Install it first:
+# pip install git+https://github.com/google-deepmind/tracr.git
+chex
+dm-haiku
+einops
+jax
+jaxlib
+networkx
+numpy
+typing_extensions

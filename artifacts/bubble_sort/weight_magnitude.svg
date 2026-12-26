@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-label="bubble_sort Transformer 非零权重大小分布">
+<rect width="1100" height="700" fill="#f7f4ee"/>
+<text x="36" y="42" fill="#1c1915" font-size="28" font-weight="600" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">非零权重的绝对值只落在 1、50、100</text>
+<text x="36" y="70" fill="#5e584e" font-size="14" font-weight="400" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">正负两侧共用同一计数刻度。每个柱覆盖绝对值翻倍的一段。零权重不画进这张图。</text>
+<text x="36" y="104" fill="#1f7a4d" font-size="14" font-weight="600" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1769 个正权重</text>
+<text x="220" y="104" fill="#c4512c" font-size="14" font-weight="600" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">350 个负权重</text>
+<text x="420" y="104" fill="#5e584e" font-size="14" font-weight="400" text-anchor="start" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">非零 2119 / 全部 852410</text>
+<line x1="78" y1="395.0" x2="1064" y2="395.0" stroke="#e4ddd0" stroke-width="1"/>
+<line x1="78" y1="340.2" x2="1064" y2="340.2" stroke="#e4ddd0" stroke-width="1"/>
+<line x1="78" y1="449.8" x2="1064" y2="449.8" stroke="#e4ddd0" stroke-width="1"/>
+<text x="68" y="344.25" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">500</text>
+<text x="68" y="453.75" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">500</text>
+<line x1="78" y1="285.5" x2="1064" y2="285.5" stroke="#e4ddd0" stroke-width="1"/>
+<line x1="78" y1="504.5" x2="1064" y2="504.5" stroke="#e4ddd0" stroke-width="1"/>
+<text x="68" y="289.5" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1000</text>
+<text x="68" y="508.5" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1000</text>
+<line x1="78" y1="230.8" x2="1064" y2="230.8" stroke="#e4ddd0" stroke-width="1"/>
+<line x1="78" y1="559.2" x2="1064" y2="559.2" stroke="#e4ddd0" stroke-width="1"/>
+<text x="68" y="234.75" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1500</text>
+<text x="68" y="563.25" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1500</text>
+<line x1="78" y1="176.0" x2="1064" y2="176.0" stroke="#e4ddd0" stroke-width="1"/>
+<line x1="78" y1="614.0" x2="1064" y2="614.0" stroke="#e4ddd0" stroke-width="1"/>
+<text x="68" y="180.0" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">2000</text>
+<text x="68" y="618.0" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">2000</text>
+<line x1="78" y1="395.0" x2="1064" y2="395.0" stroke="#1c1915" stroke-width="1.2"/>
+<text x="68" y="399.0" fill="#5e584e" font-size="12" font-weight="400" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<rect x="97.7" y="212.2" width="101.4" height="182.8" fill="#1f7a4d"/>
+<rect x="97.7" y="395.0" width="101.4" height="38.3" fill="#c4512c"/>
+<rect x="802.0" y="391.7" width="101.4" height="3.3" fill="#1f7a4d"/>
+<rect x="942.9" y="387.3" width="101.4" height="7.7" fill="#1f7a4d"/>
+<line x1="78.0" y1="622" x2="78.0" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="78.0" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+<line x1="218.9" y1="622" x2="218.9" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="218.85714285714286" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<line x1="359.7" y1="622" x2="359.7" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="359.7142857142857" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">4</text>
+<line x1="500.6" y1="622" x2="500.6" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="500.57142857142856" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">8</text>
+<line x1="641.4" y1="622" x2="641.4" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="641.4285714285714" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">16</text>
+<line x1="782.3" y1="622" x2="782.3" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="782.2857142857143" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">32</text>
+<line x1="923.1" y1="622" x2="923.1" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="923.1428571428571" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">64</text>
+<line x1="1064.0" y1="622" x2="1064.0" y2="628" stroke="#5e584e" stroke-width="1"/>
+<text x="1064" y="646" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">128</text>
+<text x="550.0" y="678" fill="#5e584e" font-size="14" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">权重绝对值，按 2 的幂分段</text>
+<text x="148.42857142857144" y="184.2445" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">权重恰好为 +1</text>
+<text x="148.42857142857144" y="200.2445" fill="#1c1915" font-size="13" font-weight="600" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">1669</text>
+<text x="148.42857142857144" y="451.325" fill="#1c1915" font-size="13" font-weight="600" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">350</text>
+<text x="148.42857142857144" y="467.325" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">权重恰好为 -1</text>
+<text x="852.7142857142858" y="317.0" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">权重恰好为 50</text>
+<text x="852.7142857142858" y="333.0" fill="#1c1915" font-size="13" font-weight="600" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">30</text>
+<line x1="852.7" y1="339.0" x2="852.7" y2="387.7" stroke="#5e584e" stroke-width="1"/>
+<text x="993.5714285714286" y="277.0" fill="#5e584e" font-size="12" font-weight="400" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">权重恰好为 100</text>
+<text x="993.5714285714286" y="293.0" fill="#1c1915" font-size="13" font-weight="600" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">70</text>
+<line x1="993.6" y1="299.0" x2="993.6" y2="383.3" stroke="#5e584e" stroke-width="1"/>
+</svg>
